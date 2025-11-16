@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-purple-primary: #7c3aed;
+  --color-purple-600: #7c3aed;
+  --color-purple-700: #6d28d9;
+  --color-pink-light: #fce7f3;
+  --color-pink-50: #fdf2f8;
+  --color-pink-100: #fce7f3;
+  --color-pink-200: #fbcfe8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+html {
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #7c3aed, #a78bfa);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #6d28d9, #7c3aed);
+}
+
+strong {
+  font-weight: 700;
+  color: #374151;
+}
+
+a {
+  position: relative;
+  text-decoration: none;
+}
+
+::selection {
+  background-color: #ddd6fe;
+  color: #4c1d95;
+}
+
+::-moz-selection {
+  background-color: #ddd6fe;
+  color: #4c1d95;
+}
